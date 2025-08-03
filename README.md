@@ -45,24 +45,24 @@
 ### Installation
 
 1. **Clone the repository**
-   \`\`\`bash
+   ```bash
    git clone https://github.com/yourusername/flowsync.git
    cd flowsync
-   \`\`\`
+   ```
 
 2. **Install dependencies**
-   \`\`\`bash
+   ```bash
    npm install
    # or
    yarn install
-   \`\`\`
+   ```
 
 3. **Run the development server**
-   \`\`\`bash
+   ```bash
    npm run dev
    # or
    yarn dev
-   \`\`\`
+   ```
 
 4. **Open your browser**
    Navigate to [http://localhost:3000](http://localhost:3000)
@@ -83,7 +83,7 @@
 
 ## 🎯 Project Structure
 
-\`\`\`
+```
 flowsync/
 ├── app/                    # Next.js app directory
 │   ├── page.tsx           # Main dashboard
@@ -102,18 +102,18 @@ flowsync/
 │   └── use-pro-features.ts
 ├── lib/                  # Utility functions
 └── public/              # Static assets
-\`\`\`
+```
 
 ## 🔧 Configuration
 
 ### Environment Variables
 Create a `.env.local` file in the root directory:
 
-\`\`\`env
+```env
 # Optional: Add your API keys here
 NEXT_PUBLIC_APP_NAME=FlowSync
 NEXT_PUBLIC_APP_VERSION=1.0.0
-\`\`\`
+```
 
 ### Customization
 - **Colors**: Modify `tailwind.config.ts` for custom color schemes
